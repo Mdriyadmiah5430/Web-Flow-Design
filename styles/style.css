@@ -1,0 +1,213 @@
+*{
+    box-sizing: border-box;
+    
+}
+.header-main{
+    background: url(/Assets/Hero-bg.png);
+    min-height: 600px;
+}
+.banner-navber{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.banner-navber-left{
+    font-size: 34px;
+    font-weight:900px ;
+    font-family: "Inter", sans-serif;
+    color: #4e47ff;
+}
+.banner-navber-right{
+    width: 132px;
+    height: 48px;
+ font-family: "Inter", sans-serif;
+    background-color: #4e47ff;
+    color: white;
+    border-radius: 5px;
+}
+
+.banner-middle{
+    justify-content: center;
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    width: 905px;
+    margin-left: 170px;
+    margin-top: 120px;
+    font-size: 35px;
+    font-weight: 700;
+    
+}
+.banner-middle-bth{
+    width: 152px;
+    height: 48px;
+ font-family: "Inter", sans-serif;
+    background-color: #4e47ff;
+    color: white;
+    border-radius: 5px;
+
+}
+.main-first-section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 80px;
+}
+.main-left{
+    width: 417px;
+    height: 150px;
+    
+    
+}
+.main-right{
+    border-radius: 50px;
+}
+.main-left-heading{
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Raleway;
+    color: #252432;
+}
+.main-left-paragraph{
+    color: #25243280;
+    font-size: 18px;
+    font-weight: 700;
+       font-family: Raleway;
+}
+.main-left-btn{
+       width: 229px;
+    height: 48px;
+ font-family: "Inter", sans-serif;
+    background-color: #4e47ff;
+    color: white;
+    border-radius: 5px;
+
+}
+.main-second-part{
+    width: 1000px;
+    min-height: 300px;
+   margin-left: 120px;
+   margin-top: 50px;
+   padding-top: 40px;
+    text-align: center;
+    background-color: #4e47ff1a;
+    border-radius: 40px;
+}
+.main-second-heading{
+    font-size: 28px;
+    font-weight: 700;
+    color: #252432;
+    font-family: Raleway;
+}
+.main-card-section{
+    width: 150px;
+    height: 100px;
+    
+}
+.main-card-first{
+    font-size: 60px;
+    font-weight: 700;
+    color: #4e47ff;
+    margin-bottom: 8px;
+}
+.main-card-second{
+    color: #00000080;
+}
+.main-card{
+    display: flex;
+    justify-content: space-around;
+}
+.main-user-section{
+    margin-top: 60px;
+    margin-left: 170px;
+    border-radius: 50px;
+}
+.main-focus-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 60px;
+}
+.main-focus-heading{
+font-size: 28px;
+    font-weight: 700;
+    color: #252432;
+    font-family: Raleway;
+}
+.main-focus-img{
+    width: 600px;
+    height: 300px;
+    border-radius: 60px;
+}
+.main-focus-paragraph{
+     color: #25243280;
+    font-size: 18px;
+    font-weight: 700;
+       font-family: Raleway;
+}
+.main-focus-btn{
+     width: 229px;
+    height: 48px;
+ font-family: "Inter", sans-serif;
+    background-color: #4e47ff;
+    color: white;
+    border-radius: 5px;
+}
+.form-lavel-first-text{
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 3px;
+}
+.form-div{
+    margin-bottom: 10px;
+}
+.form-input-field{
+    width: 400px;
+    height: 50px;
+    background-color: #FFFFFF;
+    border: 1px solid #D6DDED;
+    border-radius: 10px;
+    padding: 5px;
+}
+.form-btn{
+    width: 400px;
+    height: 50px;
+     border-radius: 10px;
+    padding: 5px;
+    background-color: #4e47ff;
+    color: white;
+}
+.main-form-heading{
+    width: 450px;
+    font-size: 60px;
+    font-weight: 700;
+    color: #000000;
+}
+.main-form-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.main-footer{
+    width: 580px;
+    height: 200px;
+    background-color: #ffffff80;
+    margin-left: 300px;
+    margin-top: 100px;
+}
+.footer-heading{
+     font-size: 84px;
+    font-weight:900px ;
+    font-family: "Inter", sans-serif;
+    color: #4e47ff;
+    padding-top: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+.footer-paragraph{
+     color: #25243280;
+    font-size: 18px;
+    font-weight: 700;
+       font-family: Raleway;
+}
